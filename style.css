@@ -1,0 +1,37 @@
+body{
+    background-image: url('https://d3rqz33hmpm7kb.cloudfront.net/25cd5078-1548-4627-b6e5-90ccdf3e44fa_Quiz-Animation-Gif-Slower.gif');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+  
+}
+
+h1{
+    padding: 50px;
+    text-align: center;
+}
+
+p{
+      text-align: left;
+      width: 150%;
+}
+
+.quiz{
+    background-color: beige;
+    margin: 2% auto;
+    padding: 20px;
+    border-radius: 25px;
+    width: 50%;
+    box-shadow: 0 0 5px;
+}
+
+.button{
+    margin: 3%;
+}
+
+.resultado {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #2c3e50;
+}
